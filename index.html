@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Gem | Aspiring Web Developer</title>
+<meta name="description" content="Portfolio of Gem, a BSCS student and aspiring web developer based in Manila.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#home" class="logo"><span class="logo-mark">&lt;/&gt;</span> <span data-edit>Web Development</span></a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="eyebrow"><span class="dot"></span> <span data-edit>BSCS · 2ND YEAR</span></p>
+
+    <h1 class="hero-title">
+      <span class="line-grey">HI, I'M</span>
+      <span class="line-blue" data-edit>GEM</span>
+    </h1>
+
+    <p class="hero-role">&gt; <span data-edit>Aspiring Web Developer</span><span class="cursor">_</span></p>
+
+    <p class="hero-tagline" data-edit>"To experience something is to know the existence of that thing."</p>
+
+    <div class="hero-buttons">
+      <a href="#contact" class="btn btn-ghost">GET IN TOUCH</a>
+    </div>
+
+    <p class="hero-loc">◎ <span data-edit>Manila, Philippines</span></p>
+  </div>
+
+  <div class="hero-photo">
+    <div class="ring"></div>
+    <div class="ring ring-2"></div>
+
+    <div class="photo-frame">
+      <img src="images/photo.png" alt="Photo of Gem" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');">
+    </div>
+    <div class="badge">
+      <strong>BSCS</strong>
+      <span data-edit>YEAR 2</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section reveal">
+  <p class="sec-label">ABOUT</p>
+  <h2>ABOUT <span class="blue">ME</span></h2>
+
+  <div class="about-grid">
+    <div class="about-text">
+      <p data-edit>A motivated BSCS student working toward becoming a web developer. Currently building foundation with C, Java, and HTML/CSS.</p>
+      <p data-edit>I learn best by doing: I like trying things out, breaking them, and understanding why they work.</p>
+      <p data-edit>Right now I'm focused on growing my skills, building small projects, and getting better with every one.</p>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><span class="num" data-edit>02</span><span class="lbl" data-edit>YEAR LEVEL<br>BSCS</span></div>
+      <div class="stat"><span class="num" data-edit>04</span><span class="lbl" data-edit>LANGUAGES<br>&amp; COUNTING</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WORK ============ -->
+<section id="work" class="section reveal">
+  <p class="sec-label">WORK</p>
+  <h2>FEATURED <span class="blue">WORK</span></h2>
+  <p class="sec-sub" data-edit>A look at what I've worked on so far, with more on the way.</p><!-- ✏️ EDIT: sub text -->
+
+  <div class="cards">
+
+    <article class="card">
+      <div class="card-top"><span class="card-num">01</span><span class="card-cat" data-edit>PAST WORK · GRADE 12 RESEARCH</span></div>
+      <div class="card-visual lora" aria-hidden="true">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <h3 data-edit>LoRa-Based Wireless Communication System</h3>
+      <p data-edit>A group research project on a wireless communication system built with LoRa technology.</p>
+      <div class="tags"><span data-edit>Documentation</span><span data-edit>Research</span><span data-edit>LoRa</span></div>
+      <p class="award">★ <span data-edit>Best Research Project</span></p>
+    </article>
+
+    <article class="card soon">
+      <div class="card-top"><span class="card-num">02</span><span class="card-cat" data-edit>WEB PROJECT</span></div>
+      <div class="card-visual placeholder" aria-hidden="true"><span>COMING SOON</span></div>
+      <h3 data-edit>Personal Website Project</h3>
+      <p data-edit>Something is to be built. Check back soon!</p>
+      <div class="tags"><span data-edit>HTML</span><span data-edit>CSS</span></div>
+    </article>
+
+    <article class="card soon">
+      <div class="card-top"><span class="card-num">03</span><span class="card-cat" data-edit>APP DEV</span></div>
+      <div class="card-visual placeholder" aria-hidden="true"><span>COMING SOON</span></div>
+      <h3 data-edit>App Development Project</h3>
+      <p data-edit>An upcoming project built with C#. Details to come.</p>
+      <div class="tags"><span data-edit>C#</span></div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section reveal">
+  <p class="sec-label">SKILLS</p>
+  <h2>TOOLS &amp; <span class="blue">SKILLS</span></h2>
+
+  <div class="skills">
+    <div class="skill"><span class="sk-icon">C</span><div><strong data-edit>C</strong><small data-edit>Coursework</small></div></div>
+    <div class="skill"><span class="sk-icon">J</span><div><strong data-edit>Java</strong><small data-edit>Coursework</small></div></div>
+    <div class="skill"><span class="sk-icon">&lt;/&gt;</span><div><strong data-edit>HTML</strong><small data-edit>Building pages</small></div></div>
+    <div class="skill"><span class="sk-icon">{ }</span><div><strong data-edit>CSS</strong><small data-edit>Styling &amp; layout</small></div></div>
+    <div class="skill"><span class="sk-icon">C#</span><div><strong data-edit>C#</strong><small data-edit>Learning</small></div></div>
+    <div class="skill"><span class="sk-icon">⌥</span><div><strong data-edit>Git &amp; GitHub</strong><small data-edit>Getting started</small></div></div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section reveal">
+  <p class="sec-label">CONTACT</p>
+  <h2 class="big">LET'S BUILD <span class="blue">SOMETHING</span></h2>
+
+  <div class="contact-grid">
+
+    <!-- EMAIL -->
+    <a class="contact" data-edit href="mailto:gembalgemino@gmail.com">
+      <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+      <span class="c-text"><small>EMAIL</small><b>gembalgemino@gmail.com</b></span>
+    </a>
+
+    <!-- GITHUB -->
+    <a class="contact" data-edit href="https://github.com/liliesxu" target="_blank" rel="noopener">
+      <span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.34.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span>
+      <span class="c-text"><small>GITHUB</small><b>github.com/liliesxu</b></span>
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a class="contact" data-edit href="https://instagram.com/yuejwem.xo" target="_blank" rel="noopener">
+      <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></span>
+      <span class="c-text"><small>INSTAGRAM</small><b>@yuejwem.xo</b></span>
+    </a>
+
+    <!-- X (TWITTER) -->
+    <a class="contact" data-edit href="https://x.com/koobiixe" target="_blank" rel="noopener">
+      <span class="c-icon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231Zm-1.161 17.52h1.833L7.084 4.126H5.117Z"/></svg></span>
+      <span class="c-text"><small>X</small><b>@koobiixe</b></span>
+    </a>
+
+    <!-- MOBILE -->
+    <a class="contact" data-edit href="tel:+639305453668">
+      <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg></span>
+      <span class="c-text"><small>MOBILE</small><b>+63 930 545 3668</b></span>
+    </a>
+
+    <!-- LOCATION -->
+    <div class="contact static">
+      <span class="c-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>
+      <span class="c-text"><small>BASED IN</small><b data-edit>Manila, Philippines</b></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <span data-edit>DESIGNING THE FUTURE, ONE LINE AT A TIME.</span><!-- ✏️ EDIT: footer line -->
+ 
+<script src="script.js"></script>
+</body>
+</html>
