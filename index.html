@@ -16,13 +16,13 @@
 
   <header>
     <nav class="top-nav">
-      <a href="#home">HOME</a>
-      <a href="#about">ABOUT</a>
-      <a href="#more">MORE</a>
+      <button type="button" class="nav-link active" data-target="home">HOME</button>
+      <button type="button" class="nav-link" data-target="about">ABOUT</button>
+      <button type="button" class="nav-link" data-target="more">MORE</button>
     </nav>
   </header>
 
-  <main id="home" class="welcome-container">
+  <main id="home" class="tab-panel active welcome-container">
     <h1 class="welcome-title">Welcome</h1>
 
     <div class="portfolio-pill">Portfolio</div>
@@ -37,63 +37,41 @@
       <a href="elaiza.html" class="member-btn">MATEO</a>
     </div>
   </main>
+
+  <section id="about" class="tab-panel welcome-container">
+    <h1 class="section-title">About Us</h1>
+    <div class="portfolio-pill">Our Team</div>
+    <p class="welcome-desc">
+      We are a team of BSCS students from PUP collaborating on our Application Development and Emerging Technologies (ADET) web portfolio. Select any member in the Home tab to view our individual profiles.
+    </p>
+  </section>
+
+  <section id="more" class="tab-panel welcome-container">
+    <h1 class="section-title">More Info</h1>
+    <div class="portfolio-pill">ADET Project</div>
+    <p class="welcome-desc">
+      Built using HTML, CSS, and JavaScript, featuring GitHub collaborative workflows including branching, pull requests, and merge conflict resolution.
+    </p>
+  </section>
+
+  <script>
+    const navButtons = document.querySelectorAll('.nav-link');
+    const panels = document.querySelectorAll('.tab-panel');
+
+    navButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        navButtons.forEach(btn => btn.classList.remove('active'));
+        panels.forEach(panel => panel.classList.remove('active'));
+
+        button.classList.add('active');
+        const targetPanel = document.getElementById(button.dataset.target);
+        if (targetPanel) {
+          targetPanel.classList.add('active');
+        }
+      });
+    });
+  </script>
 
 </body>
 </html>
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Welcome | Group Portfolio</title>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="welcome.css">
-</head>
-<body>
-
-  <div class="cloud cloud-1"></div>
-  <div class="cloud cloud-2"></div>
-  <div class="cloud cloud-3"></div>
-  <div class="cloud cloud-4"></div>
-
-  <header>
-    <nav class="top-nav">
-      <a href="#home">HOME</a>
-      <a href="#about">ABOUT</a>
-      <a href="#more">MORE</a>
-    </nav>
-  </header>
-
-  <main id="home" class="welcome-container">
-    <h1 class="welcome-title">Welcome</h1>
-
-    <div class="portfolio-pill">Portfolio</div>
-
-    <p class="welcome-desc">
-      Welcome to our group portfolio! Click on a member below to get to know each of us better.
-    </p>
-
-    <div class="member-buttons">
-      <a href="aguyen.html" class="member-btn">AGUYEN</a>
-      <a href="balgemino.html" class="member-btn">BALGEMINO</a>
-      <a href="elaiza.html" class="member-btn">MATEO</a>
-    </div>
-  </main>
-
-  <section id="about" class="info-section">
-    <h2>About Us</h2>
-    <p>
-      We are a team of BSCS students from PUP collaborating on our Application Development and Emerging Technologies (ADET) web portfolio.
-    </p>
-  </section>
-
-  <section id="more" class="info-section">
-    <h2>More Info</h2>
-    <p>
-      Built using HTML, CSS, and GitHub collaborative workflows including branching, pull requests, and merge conflict resolution.
-    </p>
-  </section>
-
-</body>
 </html>
