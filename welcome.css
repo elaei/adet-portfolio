@@ -141,3 +141,26 @@ header {
     max-width: 300px;
   }
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+.info-section {
+  max-width: 720px;
+  text-align: center;
+  padding: 60px 24px;
+  z-index: 2;
+}
+
+.info-section h2 {
+  color: #4b7491;
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+
+.info-section p {
+  color: #e4e8eb;
+  font-size: 15px;
+  line-height: 1.6;
+}
