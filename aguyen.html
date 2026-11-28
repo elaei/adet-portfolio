@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="https://googleapis.com">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Portfolio</title>
+
+  <style>
+    
+    :root {
+      --bg: #05310b;        
+      --pill: #eac9b2;      
+      --pill-text: #5c4127;
+      --card: #eac9b2;      
+      --card-text: #5c4127;
+      --label: #b5532f;     
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 24px;
+      padding: 24px;
+      background: var(--bg);
+      font-family: 'Modak', cursive, sans-serif;
+
+    }
+
+    
+    #name {                                   
+      width: 100%;
+      max-width: 420px;               
+      height: 96px;                    
+      border-radius: 999px;            
+      border: 6px solid var(--card);
+      background: var(--pill);
+      color: var(--pill-text);
+      font: inherit;
+      font-size: 1.8rem;
+      font-weight: 700;
+      line-height: 1.1;
+      padding: 0 32px;
+      cursor: pointer;
+      transition: max-width .4s ease, height .4s ease, font-size .4s ease;
+    }
+    #name:hover { box-shadow: 0 0 0 8px rgba(247, 243, 232, .25); }
+    #name:focus-visible { outline: 4px solid var(--card); outline-offset: 6px; }
+
+    
+    #name.small { max-width: 300px; height: 64px; font-size: 1.2rem; }  
+
+    #hint { margin: 0; color: var(--card); opacity: .7; }
+
+    
+    #details {
+      width: 100%;
+      max-width: 420px;
+      background: var(--card);
+      color: var(--card-text);
+      border-radius: 28px;             
+      padding: 24px 32px;
+      display: none;
+    }
+    #details.open { display: block; animation: show .4s ease; }
+    @keyframes show {
+      from { opacity: 0; transform: translateY(12px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    dl { margin: 0; }
+    dt { font-weight: 700; color: var(--label); font-size: .95rem; margin-top: 14px; }
+    dt:first-child { margin-top: 0; }
+    dd { margin: 2px 0 0; font-size: 1.15rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      #name, #details.open { transition: none; animation: none; }
+    }
+  </style>
+</head>
+
+<body>
+  
+  <button id="name" aria-expanded="false" aria-controls="details">Eight</button>
+  <p id="hint">Bawal ipanglakad ang pantalon.</p>   
+  
+
+  <section id="details">
+    <dl>
+      <dt>Name</dt><dd>Juleight B. Aguyen</dd>
+      <dt>Section</dt><dd>BSCS 2-2</dd>
+      <dt>Program</dt><dd>Bachelor of Science in Computer Science</dd>
+      <dt>Year</dt><dd>2nd Year</dd>
+      <dt>University</dt><dd>Polytechnic University Of The Philippines</dd>
+    </dl>
+  </section>
+
+  
+  <script>
+    const nameBtn = document.getElementById("name");
+    const details = document.getElementById("details");
+    const hint = document.getElementById("hint");
+
+    nameBtn.addEventListener("click", () => {
+      const isOpen = details.classList.toggle("open");
+      nameBtn.classList.toggle("small", isOpen);
+      nameBtn.setAttribute("aria-expanded", isOpen);
+      hint.textContent = isOpen
+        ? "Click my name again to hide."
+        : "Bawal ipanglakad ang pantalon.";
+    });
+  </script>
+</body>
+</html>
