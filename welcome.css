@@ -1,0 +1,143 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #080b0a;
+  color: #ffffff;
+  font-family: 'Montserrat', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  overflow-x: hidden;
+}
+
+header {
+  width: 100%;
+  max-width: 1100px;
+  padding: 36px 24px 0;
+  z-index: 2;
+}
+
+.top-nav {
+  background-color: #1f2e45;
+  border-radius: 50px;
+  padding: 16px 40px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.top-nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: 0.3s ease;
+}
+
+.top-nav a:hover {
+  color: #4f7896;
+}
+
+.welcome-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 24px 60px;
+  max-width: 1100px;
+  width: 100%;
+  z-index: 2;
+}
+
+.welcome-title {
+  font-size: 110px;
+  font-weight: 800;
+  color: #4b7491;
+  line-height: 1;
+  margin-bottom: 24px;
+}
+
+.portfolio-pill {
+  background: linear-gradient(90deg, #ffffff 0%, #dcdcdc 48%, #111413 100%);
+  color: #2c353d;
+  font-size: 32px;
+  font-weight: 600;
+  padding: 12px 110px;
+  border-radius: 50px;
+  margin-bottom: 32px;
+}
+
+.welcome-desc {
+  max-width: 720px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #e4e8eb;
+  margin-bottom: 48px;
+}
+
+.member-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 32px;
+  width: 100%;
+  flex-wrap: wrap;
+}
+
+.member-btn {
+  background-color: #4d7896;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  padding: 18px 0;
+  width: 280px;
+  border-radius: 50px;
+  transition: 0.3s ease;
+}
+
+.member-btn:hover {
+  background-color: #6293b5;
+  transform: translateY(-3px);
+}
+
+.cloud {
+  position: fixed;
+  width: 240px;
+  height: 110px;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.85) 15%, rgba(255, 255, 255, 0.25) 55%, transparent 75%);
+  filter: blur(18px);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.cloud-1 { top: -20px; right: 12%; }
+.cloud-2 { top: 24%; left: -30px; width: 280px; height: 140px; }
+.cloud-3 { top: 45%; right: -40px; width: 280px; height: 140px; }
+.cloud-4 { bottom: -30px; left: 22%; width: 320px; height: 120px; }
+
+@media (max-width: 768px) {
+  .welcome-title {
+    font-size: 64px;
+  }
+
+  .portfolio-pill {
+    font-size: 24px;
+    padding: 10px 64px;
+  }
+
+  .member-btn {
+    width: 100%;
+    max-width: 300px;
+  }
+}
