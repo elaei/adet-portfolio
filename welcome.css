@@ -4,22 +4,25 @@
   box-sizing: border-box;
 }
 
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
 body {
   background-color: #080b0a;
   color: #ffffff;
   font-family: 'Montserrat', sans-serif;
-  min-height: 100vh;
   display: flex;
   flex-direction: column;
   align-items: center;
   position: relative;
-  overflow-x: hidden;
 }
 
 header {
   width: 100%;
   max-width: 1100px;
-  padding: 36px 24px 0;
+  padding: 32px 24px 0;
   z-index: 2;
 }
 
@@ -32,48 +35,67 @@ header {
   align-items: center;
 }
 
-.top-nav a {
+.nav-link {
+  background: none;
+  border: none;
   color: #ffffff;
-  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
   font-size: 15px;
   font-weight: 600;
   letter-spacing: 1px;
+  cursor: pointer;
   transition: 0.3s ease;
 }
 
-.top-nav a:hover {
-  color: #4f7896;
+.nav-link:hover,
+.nav-link.active {
+  color: #6ea3c7;
+}
+
+.tab-panel {
+  display: none;
+}
+
+.tab-panel.active {
+  display: flex;
 }
 
 .welcome-container {
   flex: 1;
-  display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 40px 24px 60px;
+  padding: 20px 24px 40px;
   max-width: 1100px;
   width: 100%;
   z-index: 2;
 }
 
 .welcome-title {
-  font-size: 110px;
+  font-size: 104px;
   font-weight: 800;
   color: #4b7491;
   line-height: 1;
-  margin-bottom: 24px;
+  margin-bottom: 22px;
+}
+
+.section-title {
+  font-size: 76px;
+  font-weight: 800;
+  color: #4b7491;
+  line-height: 1;
+  margin-bottom: 22px;
 }
 
 .portfolio-pill {
   background: linear-gradient(90deg, #ffffff 0%, #dcdcdc 48%, #111413 100%);
   color: #2c353d;
-  font-size: 32px;
+  font-size: 30px;
   font-weight: 600;
-  padding: 12px 110px;
+  padding: 10px 100px;
   border-radius: 50px;
-  margin-bottom: 32px;
+  margin-bottom: 28px;
 }
 
 .welcome-desc {
@@ -81,7 +103,7 @@ header {
   font-size: 15px;
   line-height: 1.6;
   color: #e4e8eb;
-  margin-bottom: 48px;
+  margin-bottom: 42px;
 }
 
 .member-buttons {
@@ -127,40 +149,24 @@ header {
 .cloud-4 { bottom: -30px; left: 22%; width: 320px; height: 120px; }
 
 @media (max-width: 768px) {
-  .welcome-title {
-    font-size: 64px;
+  html, body {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+  }
+
+  .welcome-title,
+  .section-title {
+    font-size: 56px;
   }
 
   .portfolio-pill {
-    font-size: 24px;
-    padding: 10px 64px;
+    font-size: 22px;
+    padding: 10px 56px;
   }
 
   .member-btn {
     width: 100%;
     max-width: 300px;
   }
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-.info-section {
-  max-width: 720px;
-  text-align: center;
-  padding: 60px 24px;
-  z-index: 2;
-}
-
-.info-section h2 {
-  color: #4b7491;
-  font-size: 28px;
-  margin-bottom: 16px;
-}
-
-.info-section p {
-  color: #e4e8eb;
-  font-size: 15px;
-  line-height: 1.6;
 }
